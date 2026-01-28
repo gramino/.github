@@ -9,23 +9,14 @@
 </p>
 
 <p align="center">
-  Multi-region e-commerce platform for premium grass seeds and lawn care products.
+  Ultralight outdoor gear for hikers and trekkers. Light, compact, and proven.
 </p>
 
 ---
 
 ## About
 
-Gramino is a modern e-commerce storefront serving customers across Central Europe. We sell premium grass seeds, fertilizers, and lawn care products through localized storefronts tailored to each market.
-
-## Storefronts
-
-| Domain | Market |
-| ------ | ------ |
-| [gramino.com](https://gramino.com) | International |
-| [gramino.cz](https://gramino.cz) | Czech Republic |
-| [gramino.pl](https://gramino.pl) | Poland |
-| [gramino.sk](https://gramino.sk) | Slovakia |
+Gramino is an e-commerce store for ultralight hiking and trekking gear — tents, sleeping bags, backpacks, cookware, clothing, and accessories. We serve customers across Central Europe through localized storefronts.
 
 ## Join Us
 
